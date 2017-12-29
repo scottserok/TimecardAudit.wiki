@@ -5,6 +5,11 @@ Welcome to the TimecardAudit wiki!
 
 You can browse and download the latest release from the [releases page](https://github.com/sas5437/TimecardAudit/releases).
 
+### From Source
+```
+git clone git@github.com:sas5437/TimecardAudit.git && cd TimecardAudit && gradle run
+```
+
 ### Release Notes
 #### [v0.1.0](https://github.com/sas5437/TimecardAudit/releases/download/v0.1.0/TimecardAudit.jar)
 * Split table views showing raw input and calculated time cards.
