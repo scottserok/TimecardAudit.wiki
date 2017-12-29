@@ -13,7 +13,7 @@ git clone git@github.com:sas5437/TimecardAudit.git && cd TimecardAudit && gradle
 ### Release Notes
 #### [v0.1.1](https://github.com/sas5437/TimecardAudit/releases/download/v0.1.1/TimecardAudit.jar)
 * Fix height of table so that the last row doesn't appear to be cut off.
-#### [v0.1.0](https://github.com/sas5437/TimecardAudit/releases/download/v0.1.0)
+#### [v0.1.0](https://github.com/sas5437/TimecardAudit/releases/v0.1.0)
 * Split table views showing raw input and calculated time cards.
 * Sortable table columns.
 * Shortcuts: **Esc** (to exit), **Ctrl-o** (to open a file)
