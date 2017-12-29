@@ -13,4 +13,7 @@ git clone git@github.com:sas5437/TimecardAudit.git && cd TimecardAudit && gradle
 ### Release Notes
 #### [v0.1.0](https://github.com/sas5437/TimecardAudit/releases/download/v0.1.0/TimecardAudit.jar)
 * Split table views showing raw input and calculated time cards.
+* Sortable table columns.
+* Shortcuts: **Esc** (to exit), **Ctrl-o** (to open a file)
+* Time pairs can be rounded to the nearest quarter or half hour (default is to not round).
 * [[Demo|demo-v0-1-0]]
