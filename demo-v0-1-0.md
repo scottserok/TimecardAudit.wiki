@@ -1,1 +1,0 @@
-![ADP TimeCard Demo](http://serok.us/img/adp-timecard-demo-v1.gif)
